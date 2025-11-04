@@ -23,12 +23,12 @@ const _layout = () => {
       );
     }}
   >
-        <Drawer.Screen name="index" options={{ title: "Home" }} />
+        {/* <Drawer.Screen name="index" options={{ title: "Home" }} /> */}
         <Drawer.Screen name="(color_tabs)" options={{ title: "Color Tabs"}}></Drawer.Screen>
         <Drawer.Screen name="drawer_a" options={{ title: "Drawer A"}}></Drawer.Screen>
         <Drawer.Screen name="drawer_b" options={{ title: "Drawer B"}}></Drawer.Screen>
         <Drawer.Screen name="drawer_c" options={{ title: "Drawer C"}}></Drawer.Screen> 
-        <Drawer.Screen name="drawer_d" options={{ title: "Drawer D"}}></Drawer.Screen>  
+        <Drawer.Screen name="hidden_tiles" options={{ title: "Hidden Tiles"}}></Drawer.Screen>  
     </Drawer>
 
   )
